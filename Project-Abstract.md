@@ -1,0 +1,1 @@
+We plan to build a tool for sports betting that collects betting lines from various sportsbooks and finds bets where the line is off to the market average by a wide enough margin to have a statistical edge against the sportsbook. We will also create a section that allows the user to easily track their bets and the relevant information to these bets. 
