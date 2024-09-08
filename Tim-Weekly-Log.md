@@ -3,3 +3,6 @@
 | 8/28/24  | Brainstormed project ideas and formed group  | IC  | 40  |
 | 8/30/24  | Researched more about positive EV sports betting and relevant useful tools| IC  | 30  |
 | 9/2/24  | Created Github, wiki, talked more about our visions for the project  | OC  | 30  |
+| 9/4/24  | Found API, read documentation, and got API key | IC | 50  |
+| 9/6/24  | Researched and chose tech stack, created kanban board and thought more about our vision for the project| IC | 50  |
+| 9/7/24  | Played around with and explored the API, started to get comfortable with how it works | OC | 30 |
