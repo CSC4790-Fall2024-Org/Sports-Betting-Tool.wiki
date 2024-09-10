@@ -4,6 +4,7 @@
 
 | Date | Task Description | IC / OC | Time Spent (min)|
 | ------------- | ------------- |------------- | ------------- |
-| 8/26/24  | sentence fragment  | IC  | 20  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| 9/4/24  | Completed a more detailed map out of the project with ordered steps to complete and caught up on sports betting strategies  | IC  | 20  |
+| 9/6/24  | Tried to start getting access to API on VS Code and downloaded React and Django | IC  | 50  |
+| 9/8/24  | Researched competitors to see how accurate our API was during live games and potential new features to differentiate  | OC  | 30  |
+| 9/9/24  | Added scope and risk pages to the wiki on Github  | IC  | 50  |
