@@ -1,0 +1,5 @@
+Things that went well:
+We did a good job researching potential APIs and finding one that will provide us with the information that we will need. We also did a good job deciding our tech stack. We did a good job communicating our vision for the project and getting on the same page of what the final product will look like. We determined the scope and properly identified risks and strategies to mitigate those risks. Overall, the first release went smoothly. 
+
+Things we could improve on:
+We could have finalized the demo presentation earlier and given ourselves more time to practice. We have done well working efficiently in class, but could commit more time to working on the project outside of class. We could have done some more practice with JSON and gotten more familiar with how to deal with the data that the API will be providing us. 
