@@ -8,3 +8,7 @@
 | 9/6/24  | Tried to start getting access to API on VS Code and downloaded React and Django | IC  | 50  |
 | 9/8/24  | Researched competitors to see how accurate our API was during live games and potential new features to differentiate  | OC  | 30  |
 | 9/9/24  | Added scope and risk pages to the wiki on Github  | IC  | 50  |
+| 9/11/24 | Completed user stories and started to outline model sketch | IC  | 50  |
+| 9/13/24 | Submitted model sketch and formatted Release 1 demo | OC  | 50  |
+| 9/15/24 | Finalized release 1 presentation and practiced a couple of times  | OC  | 30  |
+| 9/16/24 | Gained access to the API in VS Code and confirmed that we have access to the data  | IC  | 50  |
