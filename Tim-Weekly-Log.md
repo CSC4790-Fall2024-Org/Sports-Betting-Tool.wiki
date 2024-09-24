@@ -10,3 +10,7 @@
 | 9/11/24  | Created modelstorming sketch, explored ways to mitigate risks| IC | 50  |
 | 9/13/24  | Started to make presentation for release 1 demo | OC | 30 |
 | 9/15/24 | Finished the presentation for release 1 demo | OC | 45 |
+| 9/16/24 | Delivered Release 1 Demo | IC | 10 |
+| 9/17/24 | Did peer evaluation form | OC | 25 |
+| 9/18/24 | Did Release 1 retrospective | IC | 20 |
+| 9/20/24 | Messed around with API, started to get used to JSON and the format that the API delivers data in | OC | 60 |
