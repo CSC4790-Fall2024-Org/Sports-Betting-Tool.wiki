@@ -1,7 +1,3 @@
 Interviewed 3 of my roommates, all avid +EV sports bettors​
 
-Want a consistent stream of bets​
-
-Want the bets to be reliably devigged, not need to be manually reviewed​
-
-Want to track their bet history and see if they are performing better or worse than expected
+The things that they stressed that they would like as major features are a consistent stream of bets, reliability in the math and "devigging" of bets (err on the side of caution), and that they want to track their bet history and see how they are performing in respect to expectations. They expressed that a major frustration for them is feeling like they are not able to fully trust the tools that they are using, and feeling like they need to manually double check its work. This will be a major focus of our project, to be trustworthy and conservative, and to ensure that the bets we recommend are actually good bets.
