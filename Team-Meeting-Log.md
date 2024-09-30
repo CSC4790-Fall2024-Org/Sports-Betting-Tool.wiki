@@ -1,0 +1,1 @@
+9/24/24 Quick meeting to get on same page after Tim missed Monday's class
