@@ -12,3 +12,9 @@
 | 9/13/24 | Submitted model sketch and formatted Release 1 demo | OC  | 50  |
 | 9/15/24 | Finalized release 1 presentation and practiced a couple of times  | OC  | 30  |
 | 9/16/24 | Gained access to the API in VS Code and confirmed that we have access to the data  | IC  | 50  |
+| 9/18/24 | Began downloading required tech stack and building virtual environment | IC  | 50  |
+| 9/20/24 | Continued building environment and started integrating API | IC  | 50  |
+| 9/22/24 | Confirmed access with displaying basic API output on VS Code through Django local site  | OC  | 60  |
+| 9/23/24 | Continued working with Django and filtering through API data to change outputs | IC  | 50  |
+| 9/25/24 | Setup React site and verified display on React local site for the front end  | IC  | 50  |
+| 9/27/24 | Formatted data on React frontend app and cleaned up general bugs  | IC  | 50  |
