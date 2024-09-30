@@ -14,3 +14,7 @@
 | 9/17/24 | Did peer evaluation form | OC | 25 |
 | 9/18/24 | Did Release 1 retrospective | IC | 20 |
 | 9/20/24 | Messed around with API, started to get used to JSON and the format that the API delivers data in | OC | 60 |
+| 9/24/24 | Created Django backend, React frontend | OC | 60 |
+| 9/25/24 | Figured out some github issues, able to push and pull to github | IC | 50 |
+| 9/26/24 | Connected frontend and backend, messed around with formatting on React front end | OC | 90 |
+
