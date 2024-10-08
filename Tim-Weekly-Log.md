@@ -17,4 +17,8 @@
 | 9/24/24 | Created Django backend, React frontend | OC | 60 |
 | 9/25/24 | Figured out some github issues, able to push and pull to github | IC | 50 |
 | 9/26/24 | Connected frontend and backend, messed around with formatting on React front end | OC | 90 |
+| 9/30/24 | Created event list and market dropdown list on React component | IC | 45 | 
+| 10/2/24 | Began pulling Pinnacle odds to the backend | OC | 45 |
+| 10/3/24 | Messed around with displaying odds from Pinnacle, still work in progress | OC | 60 |
+| 10/4/24 | Built release 2 powerpoint | IC | 45 |
 
