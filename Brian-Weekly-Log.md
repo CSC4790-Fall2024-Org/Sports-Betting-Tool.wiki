@@ -18,3 +18,8 @@
 | 9/23/24 | Continued working with Django and filtering through API data to change outputs | IC  | 50  |
 | 9/25/24 | Setup React site and verified display on React local site for the front end  | IC  | 50  |
 | 9/27/24 | Formatted data on React frontend app and cleaned up general bugs  | IC  | 50  |
+| 9/30/24 | Started on displaying multiple data links | IC  | 50  |
+| 10/1/24 | Watched videos and did research on displaying multiple links  | OC  | 60  |
+| 10/2/24 | Continued trying to display multiple API links at once | IC  | 50  |
+| 10/4/24 | Mapped out release 2 demo  and built slides | IC  | 50  |
+| 10/7/24 | Presented release 2 demo slides  | IC  | 50  |
