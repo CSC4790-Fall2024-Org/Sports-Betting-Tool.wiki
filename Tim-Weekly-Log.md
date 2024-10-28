@@ -21,4 +21,8 @@
 | 10/2/24 | Began pulling Pinnacle odds to the backend | OC | 45 |
 | 10/3/24 | Messed around with displaying odds from Pinnacle, still work in progress | OC | 60 |
 | 10/4/24 | Built release 2 powerpoint | IC | 45 |
+| 10/21/24| Planned release 3 process | IC | 45 |
+| 10/22/24 | Figured out github issue, using other repo allows both group members to push/pull | OC | 30 |
+| 10/23/24 | Incorporated more sportsbooks into project | IC/OC | 90 |
+| 10/25/24 | Incorporated ESPN Bet and Hard Rock Bet into project | IC | 45 |
 
