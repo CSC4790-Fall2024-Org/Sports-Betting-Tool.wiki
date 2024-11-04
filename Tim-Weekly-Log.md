@@ -25,4 +25,9 @@
 | 10/22/24 | Figured out github issue, using other repo allows both group members to push/pull | OC | 30 |
 | 10/23/24 | Incorporated more sportsbooks into project | IC/OC | 90 |
 | 10/25/24 | Incorporated ESPN Bet and Hard Rock Bet into project | IC | 45 |
+| 10/27/24 | Troubleshooted issue with odds occasionally flipping | OC | 60 |
+| 10/28/24 | Explored feasibility of using a devigging API | IC | 50 |
+| 10/30/24 | Began coding logic for devigging odds manually | IC | 50 |
+| 10/31/24 | Continued to work on devigging logic | OC | 40 |
+| 11/01/24 | Got devigging logic to work manually, began trying to implement with rest of project | IC | 50 |
 
