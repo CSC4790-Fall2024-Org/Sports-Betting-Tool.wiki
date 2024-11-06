@@ -23,3 +23,12 @@
 | 10/2/24 | Continued trying to display multiple API links at once | IC  | 50  |
 | 10/4/24 | Mapped out release 2 demo  and built slides | IC  | 50  |
 | 10/7/24 | Presented release 2 demo slides  | IC  | 50  |
+| 10/21/24| Finally displayed multiple books for a selected market  | IC  | 50  |
+| 10/23/24| Began devigging formula logic | IC  | 50  |
+| 10/25/24| Devig logic | IC  | 50  |
+| 10/27/24| Began working on arbtirage aspect  | OC  | 100  |
+| 10/28/24| Researched arbitrage logic  | IC  | 50  |
+| 10/30/24| Implemented arbitrage basic logic | IC  | 50  |
+| 11/1/24 | Converted odds to european decimal logic | IC  | 50  |
+| 11/4/24 | Tried to get all arbitrage logic running for all markets  | IC  | 50|
+| 11/6/24 | Continued with trying to access all markets  | IC  | 50|
