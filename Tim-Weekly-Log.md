@@ -30,4 +30,9 @@
 | 10/30/24 | Began coding logic for devigging odds manually | IC | 50 |
 | 10/31/24 | Continued to work on devigging logic | OC | 40 |
 | 11/01/24 | Got devigging logic to work manually, began trying to implement with rest of project | IC | 50 |
+| 11/04/24 | Tried to implement devigging logic with existing data | IC | 50 |
+| 11/06/24 | Began working on just displaying fair odds on EventDetail page. | IC | 50 |
+| 11/07/24 | Worked on incorporating devigging logic on existing data | OC | 180 |
+| 11/08/24 | Got fair odds successfully displaying on EventDetail page | IC | 40 |
+
 
