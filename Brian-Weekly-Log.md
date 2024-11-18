@@ -32,3 +32,11 @@
 | 11/1/24 | Converted odds to european decimal logic | IC  | 50  |
 | 11/4/24 | Tried to get all arbitrage logic running for all markets  | IC  | 50|
 | 11/6/24 | Continued with trying to access all markets  | IC  | 50|
+| 11/8/24 | Added in new page for our education topics  | IC  | 50  |
+| 11/10/24| Successfully connected routes to the education page, so you can access it from home page | OC  | 60  |
+| 11/11/24| Began writing out the links to click on from education page | IC  | 50  |
+| 11/13/24 | Continued writing out the education topics and integrating them, and built rough demo for poster  | IC  | 50|
+| 11/15/24 | Successfully implemented and accessed education topics  | IC  | 50|
+| 11/17/24| Finalized presentation and the other artifacts needed for release 3 demo  | OC  | 120  |
+| 11/18/24| Release 3 demo presentation | IC  | 50  |
+
