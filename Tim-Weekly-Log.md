@@ -34,5 +34,10 @@
 | 11/06/24 | Began working on just displaying fair odds on EventDetail page. | IC | 50 |
 | 11/07/24 | Worked on incorporating devigging logic on existing data | OC | 180 |
 | 11/08/24 | Got fair odds successfully displaying on EventDetail page | IC | 40 |
+| 11/10/24 | Worked on getting EV page to display correctly calculated EV bets | OC | 120 |
+| 11/11/24 | Worked on a slightly different approach to display EV bets | IC | 50 |
+| 11/12/24 | Further worked on EV page logic, troubleshooted issues displaying incorrect percentages | OC | 150 |
+| 11/13/24 | Started to look at arbitrage page, began to implement basic ideas | IC | 40 |
+| 11/15/24 | Further worked on arbitrage page, started to work on bringing in different market | IC/OC | 120 |
 
 
