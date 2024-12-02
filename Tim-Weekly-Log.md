@@ -39,5 +39,9 @@
 | 11/12/24 | Further worked on EV page logic, troubleshooted issues displaying incorrect percentages | OC | 150 |
 | 11/13/24 | Started to look at arbitrage page, began to implement basic ideas | IC | 40 |
 | 11/15/24 | Further worked on arbitrage page, started to work on bringing in different market | IC/OC | 120 |
+| 11/17/24 | Got the arbitrage page to work, started to add bet sizing calculation | OC | 90 |
+| 11/18/24 | Discussed state of the project with Brian, talked about release 3 and what we have to do moving forward | IC | 45 |
+| 11/20/24 | Started to style the web app | IC | 45 |
+| 11/22/24 | Started working on lightning talk, slides to accompany lightning talk, and finalizing poster | IC | 45 |
 
 
