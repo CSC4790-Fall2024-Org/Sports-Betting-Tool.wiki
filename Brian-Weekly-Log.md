@@ -39,4 +39,11 @@
 | 11/15/24 | Successfully implemented and accessed education topics  | IC  | 50|
 | 11/17/24| Finalized presentation and the other artifacts needed for release 3 demo  | OC  | 120  |
 | 11/18/24| Release 3 demo presentation | IC  | 50  |
+| 11/20/24 | Continued to work on arbitrage page  | IC  | 50 |
+| 11/22/24 | Ran test cases on arbitrage page  | IC  | 50|
+| 11/25/24| Began working on styling of site  | OC  | 60  |
+| 11/30/24| Continued working on styling and final detains | OC  | 60  |
+| 12/2/24 | Submitted final poster and abstract, practiced lightning talk  | IC  | 50  |
+| 12/4/24| Lightning talk live practice | IC  | 50  |
+| 12/6/24| Presentation Day! | IC  | |
 
