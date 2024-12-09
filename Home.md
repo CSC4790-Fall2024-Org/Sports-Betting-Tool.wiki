@@ -26,7 +26,7 @@
 ### 6.3 [Code Samples](Link to wiki page)
 ### 6.4 [User Interface](Link to example)
 
-## 7.Testing
+## 7. Testing
 ### 7.1 [Test Scenarios](https://github.com/CSC4790-Fall2024-Org/Sports-Betting-Tool/wiki/Test-Cases)
 ### 7.2 [Alpha Test Results](https://github.com/CSC4790-Fall2024-Org/Sports-Betting-Tool/wiki/Alpha-Tester-Comments)
 ### 7.3 [Known Issues](Link to known issues)
