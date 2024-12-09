@@ -16,3 +16,21 @@
 ## 4.Risks
 ### 4.1 [Risk Identification and Mitigation](https://github.com/CSC4790-Fall2024-Org/Sports-Betting-Tool/wiki/Risk-Identification-and-Mitigation)
 
+## 5. Design
+### 5.1 [Design Narrative]
+### 5.2 [Design Diagram](link to design diagram here)
+
+## 6. Implementation
+### 6.1 [Development Environment](Link to tech stack wiki entry)
+### 6.2 [Implementation Challenges](Link to wiki page)
+### 6.3 [Code Samples](Link to wiki page)
+### 6.4 [User Interface](Link to example)
+
+## 7.Testing
+### 7.1 [Test Scenarios](https://github.com/CSC4790-Fall2024-Org/Sports-Betting-Tool/wiki/Test-Cases)
+### 7.2 [Alpha Test Results](https://github.com/CSC4790-Fall2024-Org/Sports-Betting-Tool/wiki/Alpha-Tester-Comments)
+### 7.3 [Known Issues](Link to known issues)
+
+##8 Future Plans
+
+##9 [Project Retrospective](https://github.com/CSC4790-Fall2024-Org/Sports-Betting-Tool/wiki/Project-Retrospective)
