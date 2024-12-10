@@ -17,7 +17,7 @@
 ### 4.1 [Risk Identification and Mitigation](https://github.com/CSC4790-Fall2024-Org/Sports-Betting-Tool/wiki/Risk-Identification-and-Mitigation)
 
 ## 5. Design
-### 5.1 [Design Narrative]
+### 5.1 [Design Narrative] (https://github.com/CSC4790-Fall2024-Org/Sports-Betting-Tool/wiki/Design-Narrative)
 ### 5.2 [Design Diagram](link to design diagram here)
 
 ## 6. Implementation
