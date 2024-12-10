@@ -32,5 +32,6 @@
 ### 7.3 [Known Issues](Link to known issues)
 
 ## 8. Future Plans
+### 8.1 [Future Plans](https://github.com/CSC4790-Fall2024-Org/Sports-Betting-Tool/wiki/Future-Plans)
 
 ## 9. [Project Retrospective](https://github.com/CSC4790-Fall2024-Org/Sports-Betting-Tool/wiki/Project-Retrospective)
