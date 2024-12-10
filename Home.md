@@ -10,7 +10,7 @@
 ### 2.1 Key User Stories (Need to add table)
 ### 2.2 [Stakeholder Interview](https://github.com/CSC4790-Fall2024-Org/Sports-Betting-Tool/wiki/Stakeholder-Interview)
 
-## 3. Scope Adjustments (Need to add)
+## 3. Scope Adjustments 
 ### 3.1 [Scope Adjustments](https://github.com/CSC4790-Fall2024-Org/Sports-Betting-Tool/wiki/Scope-Adjustments)
 
 ## 4.Risks
