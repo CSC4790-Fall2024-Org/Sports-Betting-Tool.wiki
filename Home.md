@@ -24,7 +24,7 @@
 ### 6.1 [Development Environment](https://github.com/CSC4790-Fall2024-Org/Sports-Betting-Tool/wiki/Development-Environment)
 ### 6.2 [Implementation Challenges](Link to wiki page)
 ### 6.3 [Code Samples](Link to wiki page)
-### 6.4 [User Interface](Link to example)
+### 6.4 [User Interface](https://github.com/CSC4790-Fall2024-Org/Sports-Betting-Tool/wiki/User-Interface-Examples)
 
 ## 7. Testing
 ### 7.1 [Test Scenarios](https://github.com/CSC4790-Fall2024-Org/Sports-Betting-Tool/wiki/Test-Cases)
