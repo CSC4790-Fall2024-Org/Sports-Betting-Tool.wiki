@@ -1,5 +1,5 @@
 Code to use string matching for team names:
-```
+``` javascript
 const findMatchingOdd = (odds, targetName, market) => {
     if (market.toLowerCase().includes('moneyline')) {
         return odds?.find(odd => {
@@ -13,7 +13,7 @@ const findMatchingOdd = (odds, targetName, market) => {
 ```
 
 Code for caching odds and refresh functionality:
-```
+``` python
 @csrf_exempt
 def get_odds(request):
     cached_data = cache.get("odds_data")
