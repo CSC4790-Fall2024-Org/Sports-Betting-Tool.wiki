@@ -24,7 +24,7 @@ def get_odds(request):
     cache.set("odds_data", odds_data, timeout=3600)  # Cache for 1 hour
     return JsonResponse(odds_data)
 ```
-```
+```python
 @csrf_exempt
 def refresh_odds(request):
     odds_data = fetch_sportsbook_data()
