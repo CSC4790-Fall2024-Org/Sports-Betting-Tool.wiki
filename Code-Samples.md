@@ -1,4 +1,4 @@
-Code to use string matching for team names
+Code to use string matching for team names:
 ```
 const findMatchingOdd = (odds, targetName, market) => {
     if (market.toLowerCase().includes('moneyline')) {
@@ -10,4 +10,24 @@ const findMatchingOdd = (odds, targetName, market) => {
     }
     return odds?.find(odd => odd.name === targetName);
 };
+```
+
+Code for caching odds and refresh functionality:
+```
+@csrf_exempt
+def get_odds(request):
+    cached_data = cache.get("odds_data")
+    if cached_data:
+        return JsonResponse(cached_data)
+
+    odds_data = fetch_sportsbook_data()
+    cache.set("odds_data", odds_data, timeout=3600)  # Cache for 1 hour
+    return JsonResponse(odds_data)
+```
+```
+@csrf_exempt
+def refresh_odds(request):
+    odds_data = fetch_sportsbook_data()
+    cache.set("odds_data", odds_data, timeout=3600)
+    return JsonResponse(odds_data)
 ```
