@@ -8,7 +8,6 @@
 
 ## 2. Requirements
 ### 2.1 Key User Stories 
-# Key User Stories
 
 | User Story | Status |
 |------------|--------|
